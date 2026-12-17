@@ -1,4 +1,4 @@
-
+> **项目与分支索引：[PROJECTS.md](./PROJECTS.md)** —— 动手前先看：不同项目在不同分支；征信报送自动化 = `credit-report/main`
 
 ![架构图](/.image/common/ruoyi-vue-pro-architecture.png)
 
